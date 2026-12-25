@@ -1,0 +1,8 @@
+sample n changed gold_before/after gains losses unparsed_before/after labeled agreement_before/after
+short 11236 1 6872/6872 0 0 19/20 0 -
+single-A-D 11216 0 6872/6872 0 0 0/0 0 -
+long 20200 2351 14379/14432 363 310 83/1833 20008 16281/16254
+first-per-question 202 20 143/145 4 2 2/17 202 159/161
+lower-a-to-BCD 568 568 102/340 340 102 0/0 560 96/345
+lower-a-to-X 1693 1693 205/0 0 205 0/1693 1574 277/0
+with-boxed-marker 943 943 141/0 0 141 0/943 936 230/0
