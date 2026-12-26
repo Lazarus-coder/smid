@@ -11,6 +11,8 @@ Long explanations expose a tradeoff. Across 20,200 responses the patch **matched
 | All long responses | 20,200 | 2,351 | 14,379 → 14,432 | 83 → 1,833 | 16,281 → 16,254 of 20,008 |
 | First response per long-form question | 202 | 20 | 143 → 145 | 2 → 17 | 159 → 161 of 202 |
 
+**Uppercase articles remain ambiguous.** In a separate check, both versions returned `A` for `A tricky one, but B`. Without an explicit answer marker, the patched scan takes the first standalone uppercase choice, even when it starts a sentence. Changing just the initial letter to lowercase (`a tricky one, but B`) gave `A` before the patch and `B` after it. Both versions returned `B` for `A tricky one. Answer: B`.
+
 ## Where the scan changes
 
 On the long inputs 363 scores changed from wrong to correct and 310 from correct to wrong. To isolate the behavior in [#16](https://github.com/skelf-labs/smid/issues/16), the diagnostic checks for an initial standalone lowercase `a` under the original scan's byte boundaries. This can also be a variable name. Two groups account for 2,261 of the 2,351 prediction changes.
